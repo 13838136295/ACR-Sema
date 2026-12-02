@@ -1,0 +1,270 @@
+{
+  "src/catalog_model.py": [
+    {
+      "file": "legacy_lasf_model.py",
+      "sha256": "73632f6e1e16147ddbf49e10974c25b02c26a2fac779d6731b197ed9de417317",
+      "release_changes": "Removed local import path and historical comments. Explicit graph dropout mode preserves both paper protocols. Simplified comments and docstrings."
+    }
+  ],
+  "src/_vendor/dchl/model_original.py": [
+    {
+      "file": "model.py",
+      "sha256": "dc3a875b843e1cdff38e52c2ce0c149531202c198bf2ea1d63f024939dd6d2d8",
+      "release_changes": "Copied from the experimental source. Moved to the third-party module."
+    }
+  ],
+  "src/_vendor/dchl/model.py": [
+    {
+      "file": "model.py",
+      "sha256": "46402242ae98fc299434066c823ab221a716630fcfbe2d71d79da632d47dde63",
+      "release_changes": "Added the upstream modification notice to the chronological graph implementation. Moved to the third-party module."
+    }
+  ],
+  "src/_vendor/dchl/dataset.py": [
+    {
+      "file": "dataset.py",
+      "sha256": "f5ea8f4e6152b6bb39acbe8f13a94bb44623e4c23b7539bc381845086aff9b0a",
+      "release_changes": "Added the upstream modification notice for snapshot user IDs. Moved to the third-party module."
+    }
+  ],
+  "src/_vendor/dchl/utils.py": [
+    {
+      "file": "utils.py",
+      "sha256": "4796f5f3fed863ca5e811d4a60e775f750c8908eea4ce021b8e24366f6125c16",
+      "release_changes": "Copied from the experimental source. Moved to the third-party module."
+    }
+  ],
+  "src/catalog_data.py": [
+    {
+      "file": "lasf_data.py",
+      "sha256": "c1847ee6a1d4a20e4f3026438334378a6119ce3f63a8f7c966915ed84cef8124",
+      "release_changes": "Uses imports from the release source directory. Simplified comments and docstrings."
+    }
+  ],
+  "src/oof_model.py": [
+    {
+      "file": "lasf_model.py",
+      "sha256": "377859a44bdb4ee784ac1589e66ef9b80c0d4f0e85d83b4d69ed0d3bb8ffe4ef",
+      "release_changes": "Uses imports from the release source directory. Simplified comments and docstrings."
+    }
+  ],
+  "src/personal_spectrum.py": [
+    {
+      "file": "personal_spectrum.py",
+      "sha256": "1d527673e54b222d47803203bd145157644901d4271c358489937eb60c2b8511",
+      "release_changes": "Copied from the experimental source. Simplified comments and docstrings."
+    }
+  ],
+  "src/candidate_features.py": [
+    {
+      "file": "candidate_features.py",
+      "sha256": "eb164df4c01fa19a5fde2201974cc0da56502be64515234978ebcaf8d0a77e42",
+      "release_changes": "Copied from the experimental source."
+    }
+  ],
+  "src/train_head.py": [
+    {
+      "file": "train_head.py",
+      "sha256": "51f35b83b8b6e5dde2b8c502ac6fabd4ee531c6b237aa2b89ab3a50112e837d6",
+      "release_changes": "CLI defaults select the paper revisit features and linear head."
+    }
+  ],
+  "src/routing.py": [
+    {
+      "file": "routing.py",
+      "sha256": "ade0064bf6194aad2a6dac01390afc4c4cb22494fa7a9f06ee9ca94fbffe54df",
+      "release_changes": "Copied from the experimental source."
+    }
+  ],
+  "src/test_evidence.py": [
+    {
+      "file": "test_evidence.py",
+      "sha256": "f75230568e94db0b6b3a910d756978171e079535e3e56256b4580d17947abef6",
+      "release_changes": "Copied from the experimental source."
+    }
+  ],
+  "semantic/annotate.py": [
+    {
+      "file": "离线语义标注.py",
+      "sha256": "2d4e3d80a0ba4cac1a62461dcd5d8fff39025fc57ff7c9f107a2c006e9beeda9",
+      "release_changes": "Copied from the experimental source. Simplified comments and docstrings."
+    }
+  ],
+  "semantic/encode.py": [
+    {
+      "file": "语义隐状态导出.py",
+      "sha256": "0715762352ecc7f1a3e1b84085d3048537b3321b6fbde788b1008ae4617b79bf",
+      "release_changes": "Copied from the experimental source. Simplified comments and docstrings."
+    }
+  ],
+  "semantic/map_categories.py": [
+    {
+      "file": "POI类别映射.py",
+      "sha256": "1216f4f5c093e618c20a5c4801e20f2fd5e9f1df2531a565143f852632138642",
+      "release_changes": "Requires the caller to provide the raw input path. Simplified comments and docstrings."
+    }
+  ],
+  "src/_vendor/dchl/LICENSE": [
+    {
+      "file": "LICENSE",
+      "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4",
+      "release_changes": "Copied from the experimental source. Moved to the third-party module."
+    }
+  ],
+  "src/_vendor/dchl/LICENSE-README-MIT.txt": [
+    {
+      "file": "README.md",
+      "sha256": "a0d0f891b10d519a44cfdd1142d9beed2d014784028d3076929a0f0f9a0a0060",
+      "release_changes": "Preserved the upstream README license notice in the third-party module."
+    }
+  ],
+  "src/discovery.py": [
+    {
+      "file": "explore_new_poi.py",
+      "sha256": "4cfa0d32a84b1aa3217765b591f60666bb3417689f7be1d642740846298d2d18",
+      "release_changes": "Selected definitions: stable_key, unit_rows, probability, top_ids, unique_pool, Catalog, Population, fit_head"
+    }
+  ],
+  "src/protocol_utils.py": [
+    {
+      "file": "train_personal.py",
+      "sha256": "2c3bd353d457eec49266026f4af17678c4e5c51c3331380cd3a8751887cc3ba6",
+      "release_changes": "Selected definitions: digest, seed_all, split_ids, loader"
+    },
+    {
+      "file": "run_benchmark.py",
+      "sha256": "1f53614d33385cb921c72fa3c5f0ebed23e78405f7f6d477eb35abb6466b93c0",
+      "release_changes": "Selected definitions: save_json, manifest, verify_file, pool_features, head_predictions"
+    },
+    {
+      "file": "recheck.py",
+      "sha256": "0512415ef818c91e2d89b013bdece7964dbbbddeb5162a3e082979f908cb0181",
+      "release_changes": "Selected definitions: read_json"
+    },
+    {
+      "file": "summarize.py",
+      "sha256": "921235c519c788dc7726ecfe0a1f1a199fdf873bcf12054b856e51d2c744a22b",
+      "release_changes": "Selected definitions: per_query"
+    },
+    {
+      "file": "report.py",
+      "sha256": "0ea3661e4db3721c9f9558d033f640182d6497ff6ffd8a2531043738db451b84",
+      "release_changes": "Selected definitions: resample_mean"
+    }
+  ],
+  "src/chronological.py": [
+    {
+      "file": "confirm_temporal.py",
+      "sha256": "71fc1baa613148837e471376652ba3caad145650caf612bfd254aabd6e5ed162",
+      "release_changes": "Selected definitions: dataset, queries, predict, training_inputs"
+    },
+    {
+      "file": "matched_ablation.py",
+      "sha256": "dff053ab5dc2a7418b52009045fcd85a4c8aa02b48bdb46ce49f0a3553dce338",
+      "release_changes": "Selected definitions: ordered_group, monotone_mass, query_features, calibrate, priority, score_rows, produce_orders, report_metrics"
+    }
+  ],
+  "src/benchmark.py": [
+    {
+      "file": "replay_paper.py",
+      "sha256": "c264aa374c54a18105041d045e854981a93e03b34f8b480018fd959e66da5018",
+      "release_changes": "Selected definitions: score"
+    },
+    {
+      "file": "evaluate.py",
+      "sha256": "6b9d09999684268462501097cea9ae649ace56d17ff3f4a5147101993cdc42b8",
+      "release_changes": "Selected definitions: score_metrics"
+    }
+  ],
+  "src/oof.py": [
+    {
+      "file": "cache_backbone.py",
+      "sha256": "3706b9aa8810750cb8cd7cdade8f577c6cb1e28cdc6ed0568c4efd4ecfe36a35",
+      "release_changes": "Selected definitions: train, collect"
+    }
+  ],
+  "configs/chronological_nyc.json": [
+    {
+      "file": "plan.json",
+      "sha256": "3c8111c1e54fb11cf2cbac6688e0bbbc171affb7fb7eadaf6b0c6625a46f0c77",
+      "release_changes": "Parameters and dimensions for this dataset."
+    }
+  ],
+  "configs/benchmark_nyc.json": [
+    {
+      "file": "config.json",
+      "sha256": "5202c4b9993e5fd945eb600ecd02488c0ffec734c228652a70839d69e3f07808",
+      "release_changes": "Parameters and dimensions for the archived benchmark scorer."
+    }
+  ],
+  "configs/chronological_tky.json": [
+    {
+      "file": "plan.json",
+      "sha256": "7811333683f6e70c97578bf23bc99681fbcf4b442493dc1ef805660184150e3b",
+      "release_changes": "Parameters and dimensions for this dataset."
+    }
+  ],
+  "configs/benchmark_tky.json": [
+    {
+      "file": "config.json",
+      "sha256": "05fdbbd69d8e18ee9d9e7ba2a97c0a6e3cdcd82e7bb02d7f057a89b9ecece2dc",
+      "release_changes": "Parameters and dimensions for the archived benchmark scorer."
+    }
+  ],
+  "configs/chronological_ca.json": [
+    {
+      "file": "plan.json",
+      "sha256": "55d57813d4332aaae843774c0d2c198dee74532a1e4a38827bbd2b80d4c04936",
+      "release_changes": "Parameters and dimensions for this dataset."
+    }
+  ],
+  "configs/benchmark_ca.json": [
+    {
+      "file": "config.json",
+      "sha256": "9ec50fa2214bfb27cfbd35adaf979824edc4e1eb2e71d35d6ed217c66afc24b6",
+      "release_changes": "Parameters and dimensions for the archived benchmark scorer."
+    }
+  ],
+  "configs/revisit_oof.json": [
+    {
+      "file": "config.json",
+      "sha256": "c14f7ac9b45c598f9053a359ad39f941f592ff7fb434191fe718b873400464a6",
+      "release_changes": "Archived auxiliary score training parameters with the OOF overrides applied."
+    }
+  ],
+  "adaptive_reranking/fit.py": [
+    {
+      "file": "fit.py",
+      "sha256": "d6d252538c5bb6fc7c88a0a4ea8ce56325c25de0a81cf58c684c42b1732be9d1",
+      "release_changes": "Copied byte-for-byte from the adaptive reranking implementation or its frozen weights."
+    }
+  ],
+  "adaptive_reranking/cache.py": [
+    {
+      "file": "cache.py",
+      "sha256": "57aeeef681cdbe8134e556c8585ecf64e38b851fe19f07cc2aeadd1fef27163f",
+      "release_changes": "Copied byte-for-byte from the adaptive reranking implementation or its frozen weights."
+    }
+  ],
+  "adaptive_reranking/score.py": [
+    {
+      "file": "score.py",
+      "sha256": "4b3ec4c19d847ab648553b2697acb5e5721b9cbbe8958cbf2819ceab923a609c",
+      "release_changes": "Copied byte-for-byte from the adaptive reranking implementation or its frozen weights."
+    }
+  ],
+  "adaptive_reranking/model.pt": [
+    {
+      "file": "model.pt",
+      "sha256": "860849d20195c66d8883652382cb782d7e170829b6fdfeea3ab19ee366072b11",
+      "release_changes": "Copied byte-for-byte from the adaptive reranking implementation or its frozen weights."
+    }
+  ],
+  "adaptive_reranking/ablate.py": [
+    {
+      "file": "ablate.py",
+      "sha256": "c2ed8521e2e094ee94738c4487056429b822bdb9ad6c5e89d8825f53a606e7d9",
+      "release_changes": "Copied byte-for-byte from the frozen adaptive-ablation implementation."
+    }
+  ]
+}

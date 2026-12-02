@@ -1,0 +1,17 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite the accompanying ACR-Sema manuscript."
+title: "ACR-Sema: Adaptive candidate reranking with semantic representation learning for next POI recommendation"
+type: software
+authors:
+  - family-names: Li
+    given-names: Xiaokun
+  - family-names: Jia
+    given-names: Zhichun
+  - family-names: Zhang
+    given-names: Shiqi
+  - family-names: Wang
+    given-names: Yukai
+  - family-names: Xing
+    given-names: Xing
+license: Apache-2.0
+repository-code: "https://github.com/13838136295/ACR-Sema"

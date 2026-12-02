@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.venv/
+inputs/
+runs/
+results/
+checkpoints/
+*.pt
+!/adaptive_reranking/model.pt
+*.pth
+*.pkl
+*.npy
+*.npz
+*.log

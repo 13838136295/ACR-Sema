@@ -1,0 +1,105 @@
+{
+  "benchmark": {
+    "NYC": {
+      "inputs_sha256": {
+        "train.pkl": "17e8b2843c12a2e176a8bf19afa65e6b8ccaca3cc70d56b813a4fb22e580a191",
+        "test.pkl": "fa70a5844e7942ea875365b0f1f17aa685a4cd076a150063b03d6ecacbf5520e",
+        "coordinates.pkl": "cd828895be76779718ce57b27a739f52759ed5e72c5c07649055ed80a9953adb",
+        "semantics.npz": "6303515b069c4cf4943cc4988dc8ec5496f75af5cc4d9626eba9e63a2fd563ef",
+        "semantics_属性词表.json": "cfce682a76f117e2a587eb380f06e17fb0c1c5a20b3a970bb77b1f3cfa4bda35"
+      },
+      "checkpoints_sha256": {
+        "checkpoint": "f1e64a15d58623f409aff9a887a361d90797db6c679d6ef56ce7449b6e41fb9c",
+        "revisit_head": "95ac10d29faa6e19e00ddf96da0a787c19a6c13f4c2df2f3acec2867689da8ec",
+        "discovery_head": "cf72939460453f88e179b60c4242c43c5d934caa747a9d86b16f76eceed8a204"
+      },
+      "archive_seed": 2024
+    },
+    "TKY": {
+      "inputs_sha256": {
+        "train.pkl": "eab018a6be77bceb6036f5885356eacc7422624f39c719ec31484ad6dcf20808",
+        "test.pkl": "cbc5b95c428991686fb3ac1b56baefabae82cb2fc3426485fbfc7fdd80371dea",
+        "coordinates.pkl": "0db12f809449989eb479d8c2768385aec352df82d215c685e27410cc35c44626",
+        "semantics.npz": "f6d50eb2c50fa16b08ac55c14e7ec35f87c65562e8155029e95fe58ea10424a0",
+        "semantics_属性词表.json": "64f39f5edf6706dceca723612a1e29fc0cfc26f091e0a02336345b588cd61740"
+      },
+      "checkpoints_sha256": {
+        "checkpoint": "7077770eef4731ffd3d280ee9ef3c45dcbd3a7d043dcfb61cefd32677a05077f",
+        "revisit_head": "95ac10d29faa6e19e00ddf96da0a787c19a6c13f4c2df2f3acec2867689da8ec",
+        "discovery_head": "9c9626a62f3597446e99eb43efeb166c691428fb9f7b940eded265c626c5601d"
+      },
+      "archive_seed": 2024
+    },
+    "CA": {
+      "inputs_sha256": {
+        "train.pkl": "8e4b41df8fc3f43e4bc1a5e9d7ae0be4ae242c4e9722fb8c0624b0d972a255e0",
+        "test.pkl": "00a87b66cd8cf9ef35207780db18a36ca88096a4914331fdfdf9066f2584d0c3",
+        "coordinates.pkl": "598abe561427bd38739f1cdd4d6d2b19d56f5c190e1901efc9307bb29dfe1131",
+        "semantics.npz": "faa2f067e3b0abff15d4fda995543c122b62c6bc1457a1da1f29156337136900",
+        "semantics_属性词表.json": "f6f763b8b4ce7016a7ec1ab79d974885e0336bee5c73b9e32fb5d3f064226cd5"
+      },
+      "checkpoints_sha256": {
+        "checkpoint": "a30b03f2eb452c6591bc71e07beed027b118f03faf39763c0c84a19ffc0c4fac",
+        "revisit_head": "95ac10d29faa6e19e00ddf96da0a787c19a6c13f4c2df2f3acec2867689da8ec",
+        "discovery_head": "9c9626a62f3597446e99eb43efeb166c691428fb9f7b940eded265c626c5601d"
+      },
+      "archive_seed": 2024
+    }
+  },
+  "chronological": {
+    "NYC": {
+      "inputs_sha256": {
+        "test.pkl": "1eb3916a06b16e9d00556dcff99138b7171ebfea379708ea0bbe7722925b6ad3",
+        "test_queries.json": "8d896b2380455154ac95449fd5e94c7c67bf92bfc110dfe7ce4d997b5d8b3321",
+        "train.pkl": "5db61818b3565306d9fcaff37ba2d1d38d799b583873632b080c351fecf4a857",
+        "validation.pkl": "ea1c8d45fbd80c2058b843ca6750fba2e6616a72bb6f5ab27b46f57fd02d74d8",
+        "validation_queries.json": "cfc1986068a9bf2744f7b1dbadc4cf609ddaf36d56403d718eb85f1e112fbcd4",
+        "coordinates.pkl": "cd828895be76779718ce57b27a739f52759ed5e72c5c07649055ed80a9953adb",
+        "semantics.npz": "6303515b069c4cf4943cc4988dc8ec5496f75af5cc4d9626eba9e63a2fd563ef",
+        "semantics_属性词表.json": "cfce682a76f117e2a587eb380f06e17fb0c1c5a20b3a970bb77b1f3cfa4bda35"
+      },
+      "checkpoints_sha256": {
+        "checkpoint": "0f9b8cfc77313d3e5eb487922502c53d98e2a1dd3187af57d21ac9d0186d3569",
+        "revisit_head": "95ac10d29faa6e19e00ddf96da0a787c19a6c13f4c2df2f3acec2867689da8ec",
+        "discovery_head": "06668f7522e5a07eafe650110e01e525b64230e31dbcebe548c8b3a0c225640c"
+      },
+      "archive_seed": 2024
+    },
+    "TKY": {
+      "inputs_sha256": {
+        "test.pkl": "fb4e1f87d91ee85b4d6fb4fa8d6ad85d7a18ae3af9260a8f9792805361ad51df",
+        "test_queries.json": "e2444b54c6fcce29c41c3f9ad47a33871a8a7b1967ca0c382522e4f1bbdd13e2",
+        "train.pkl": "83f03759abb7ce829e166a378c7a89a1bfe440d7849868f190979061b3ecc534",
+        "validation.pkl": "4101d285037ecffb6f2b49d9b07ffb07626006b83befae19a073ac7c4b295fc1",
+        "validation_queries.json": "f56c2d059aa196f70c4e4e5429f709b1ffc5b8e3547e906f019e8ba72b9b369c",
+        "coordinates.pkl": "0db12f809449989eb479d8c2768385aec352df82d215c685e27410cc35c44626",
+        "semantics.npz": "f6d50eb2c50fa16b08ac55c14e7ec35f87c65562e8155029e95fe58ea10424a0",
+        "semantics_属性词表.json": "64f39f5edf6706dceca723612a1e29fc0cfc26f091e0a02336345b588cd61740"
+      },
+      "checkpoints_sha256": {
+        "checkpoint": "e87fb81d8f6e73dabedd0dc297cee53828406b7470df0a4831d2d314a493f8e2",
+        "revisit_head": "8ecd2dd64592129e9cd4993e2bb37207170749364e7d8e6c181610248ef9324b",
+        "discovery_head": "6fb3cf1335d90a43cf52294fc437d16c9a16a8e93981e4c18f6981b3d02e0031"
+      },
+      "archive_seed": 2024
+    },
+    "CA": {
+      "inputs_sha256": {
+        "test.pkl": "6fd5d40e83bcb28833f6dcb9ed3a783228cf70f0b09ce2ebe105d3a98a6615cd",
+        "test_queries.json": "3833c32a44fa113f2db529166a6ed1514b93fb9776744359ee5b80bb1257d289",
+        "train.pkl": "041d81b0e5a3e394a5c1ee96cd97ed1aed5ca27177d43f72e5dcf4bce2f6e4fa",
+        "validation.pkl": "b801bfce84eb6213e5f268920d36609d98d4eb57c08c0fd59936bb9a6a706e29",
+        "validation_queries.json": "c6c242d9c96b4ebfdc67d5b9438e5d1577fcddcc30aaabf3b80d5f2a37063d37",
+        "coordinates.pkl": "598abe561427bd38739f1cdd4d6d2b19d56f5c190e1901efc9307bb29dfe1131",
+        "semantics.npz": "faa2f067e3b0abff15d4fda995543c122b62c6bc1457a1da1f29156337136900",
+        "semantics_属性词表.json": "f6f763b8b4ce7016a7ec1ab79d974885e0336bee5c73b9e32fb5d3f064226cd5"
+      },
+      "checkpoints_sha256": {
+        "checkpoint": "d306dbb36bc178a1fa905bfd7fa881df974b0ce61ee8f9181b1ed04467896405",
+        "revisit_head": "95ac10d29faa6e19e00ddf96da0a787c19a6c13f4c2df2f3acec2867689da8ec",
+        "discovery_head": "d2176dfe61e9d4c9248ee319b8d2ff717cdcfb5a753bea72c76d726b59db79d4"
+      },
+      "archive_seed": 2024
+    }
+  }
+}
